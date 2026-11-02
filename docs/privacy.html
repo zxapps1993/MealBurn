@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="MealBurn Privacy Policy: on-device data, Apple Health, Gemini meal scans, Open Food Facts, AdMob, and subscriptions.">
+  <meta name="description" content="MealBurn Privacy Policy: on-device data, Apple Health, Gemini AI features, Open Food Facts, Firebase analytics, AdMob, and subscriptions.">
   <meta name="theme-color" content="#ff6242">
   <title>Privacy Policy — MealBurn</title>
   <link rel="stylesheet" href="styles.css">
@@ -19,19 +19,20 @@
       </nav>
     </header>
 
-    <p class="eyebrow">Effective August 12, 2026</p>
+    <p class="eyebrow">Effective November 2, 2026</p>
     <h1>Privacy Policy</h1>
-    <p class="lede">MealBurn is account-free today and keeps core tracking data on your device. Optional features send only the data needed to Apple Health, Google Gemini, Open Food Facts, Apple, or Google AdMob as described here.</p>
+    <p class="lede">MealBurn is account-free today and keeps core tracking data on your device. Features send only the data they need to Apple, Google (Gemini AI, Firebase, and AdMob), or Open Food Facts, as described here.</p>
 
-    <div class="notice"><strong>The short version:</strong> MealBurn does not sell your Health data, meal log, profile measurements, or meal photos. HealthKit data is never provided to advertisers. AI meal scanning and online food search are optional third-party requests, and planned ads use separate advertising data—not your private health records.</div>
+    <div class="notice"><strong>The short version:</strong> MealBurn does not sell your Health data, meal log, profile measurements, or meal photos. HealthKit data is never sent to advertisers, AI providers, or analytics. AI meal features and online food search are optional third-party requests. The free version shows ads, which use separate advertising data—not your private health records. Firebase measures app usage and crashes without receiving your Health data, meal details, typed text, or photos.</div>
 
     <nav class="toc" aria-label="Privacy Policy contents">
       <a href="#scope">Scope</a>
       <a href="#device-data">On-device data</a>
       <a href="#health">Apple Health</a>
-      <a href="#ai">AI meal scans</a>
+      <a href="#ai">AI meal features</a>
       <a href="#search">Food search</a>
       <a href="#ads">AdMob advertising</a>
+      <a href="#analytics">Analytics &amp; crashes</a>
       <a href="#purchases">Subscriptions</a>
       <a href="#permissions">Permissions</a>
       <a href="#retention">Retention &amp; deletion</a>
@@ -69,14 +70,19 @@
           <li><strong>Wellbeing and nutrition:</strong> sleep analysis, mindful sessions, dietary energy, protein, carbohydrates, total fat, and water.</li>
         </ul>
         <p>If you separately enable meal write-back, MealBurn may write dietary energy, protein, carbohydrates, total fat, and water to Apple Health.</p>
-        <p><strong>MealBurn does not send HealthKit data to Google Gemini, Open Food Facts, AdMob, advertisers, data brokers, or our own server.</strong> We do not use HealthKit data for advertising, marketing, or data mining.</p>
+        <p><strong>MealBurn does not send HealthKit data to Google Gemini, Firebase, Open Food Facts, AdMob, advertisers, data brokers, or our own server.</strong> We do not use HealthKit data for advertising, marketing, or data mining.</p>
       </section>
 
       <section id="ai">
-        <h2>4. AI meal-photo recognition</h2>
-        <p>When you choose the AI meal scanner, MealBurn compresses the selected or captured image and sends it, a food-recognition instruction, and any optional note you enter to Google's Gemini API. Google returns an estimated food name, serving, calories, and macros. MealBurn does not intentionally save a separate copy of the scan photo in its local meal database, but the resulting meal record is stored if you add it.</p>
+        <h2>4. AI meal features</h2>
+        <p>MealBurn has two optional AI features. Both send requests to Google's Gemini models through Google's Firebase AI Logic service:</p>
+        <ul>
+          <li><strong>AI meal scan:</strong> when you scan or choose a meal photo, MealBurn compresses the image and sends it, a food-recognition instruction, and any optional note you enter. Google returns an estimated food name, serving, calories, and macros.</li>
+          <li><strong>AI meal typing (Type):</strong> when you describe a meal in the Type screen, MealBurn sends the text you type, along with a food-recognition instruction, shortly after you pause typing. Google returns the foods it recognizes with estimated servings, calories, and macros.</li>
+        </ul>
+        <p>MealBurn does not intentionally save a separate copy of a scan photo in its local meal database. A meal record is stored only if you add it.</p>
         <p>Google's handling depends on the Gemini service tier and configuration used by MealBurn. Under Google's current terms, unpaid Gemini API services may use submitted content and responses to improve Google products and may involve human review. Paid services do not use prompts or responses to improve Google products, but may log them for a limited time for abuse prevention, security, and legal obligations.</p>
-        <p>Do not include faces, documents, medical information, or other sensitive or identifying details in meal photos or notes. Using AI scanning is optional; you can log food manually or use food search instead.</p>
+        <p>Do not include faces, documents, medical information, or other sensitive or identifying details in meal photos, notes, or typed descriptions. AI features are optional; you can log food from the built-in food list or online food search instead.</p>
         <div class="links">
           <a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms ↗</a>
           <a href="https://policies.google.com/privacy">Google Privacy Policy ↗</a>
@@ -85,13 +91,14 @@
 
       <section id="search">
         <h2>5. Food search</h2>
-        <p>When you search the online food catalog, MealBurn sends the words you type to the public Open Food Facts API and receives product and nutrition results. Open Food Facts may receive ordinary network information such as your IP address and request metadata. A search result is stored by MealBurn only when you log, save, or favorite it.</p>
+        <p>When you search the online food catalog in Foods or food search, MealBurn sends the words you type to the public Open Food Facts API and receives product and nutrition results. (Text typed in the Type screen goes to Google instead, as described in section 4.) Open Food Facts may receive ordinary network information such as your IP address and request metadata. A search result is stored by MealBurn only when you log, save, or favorite it.</p>
         <div class="links"><a href="https://world.openfoodfacts.org/terms-of-use">Open Food Facts Terms ↗</a></div>
       </section>
 
       <section id="ads">
         <h2>6. Advertising with Google AdMob</h2>
-        <p>MealBurn may use Google AdMob in the ad-supported version. When ads are enabled for your app version, region, and subscription status, Google and approved ad-technology partners may collect or receive data needed to deliver, limit, secure, personalize, and measure ads.</p>
+        <p>The free version of MealBurn shows ads from Google AdMob: banner ads, native ads within screens, full-screen ads at natural breaks, and optional rewarded ads. A rewarded ad is shown only when you choose to watch it, and unlocks the feature it names—such as an AI meal scan, AI meal typing, an extra food added from search, or connecting Apple Health. MealBurn Pro removes ads, and MealBurn does not request ads for Pro subscribers.</p>
+        <p>When ads are shown, Google and approved ad-technology partners may collect or receive data needed to deliver, limit, secure, personalize, and measure ads.</p>
         <p>Depending on your choices and applicable law, this may include:</p>
         <ul>
           <li>IP address and approximate location derived from it;</li>
@@ -100,62 +107,81 @@
           <li>advertising data, such as ads displayed; and</li>
           <li>product interactions, app launches, taps, and interactions with ads.</li>
         </ul>
-        <p>Personalized advertising and cross-app tracking will be used only when required consent and Apple's App Tracking Transparency permission have been obtained. You may still receive contextual or non-personalized ads after declining personalization.</p>
-        <p>MealBurn does not provide your Apple Health data, profile measurements, meal log, or meal photos to AdMob. Where required, an in-app privacy-options control will let you revisit advertising consent or opt-out choices. An active ad-free subscription is intended to remove ad display; some limited StoreKit or fraud-prevention processing may still occur.</p>
+        <p>Personalized advertising and cross-app tracking are used only when required consent and Apple's App Tracking Transparency permission have been obtained. MealBurn asks for tracking permission when you first open the app. You can change that choice at any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking. You may still receive contextual or non-personalized ads after declining tracking.</p>
+        <p>MealBurn does not provide your Apple Health data, profile measurements, meal log, meal photos, or typed meal descriptions to AdMob.</p>
         <div class="links">
           <a href="https://policies.google.com/technologies/partner-sites">Google partner-data explanation ↗</a>
           <a href="https://policies.google.com/privacy">Google Privacy Policy ↗</a>
         </div>
       </section>
 
+      <section id="analytics">
+        <h2>7. Analytics and crash reporting</h2>
+        <p>MealBurn uses Google's Firebase Analytics and Firebase Crashlytics to understand how the app is used and to fix problems. These services receive:</p>
+        <ul>
+          <li><strong>App usage events:</strong> screens viewed and actions such as completing onboarding steps, logging a meal (with its method and meal type, such as dinner), logging activity, starting or finishing an Apple Health connection, opening the subscription screen, purchases and restores, and ad events (requested, shown, or earned).</li>
+          <li><strong>Crash and error reports:</strong> crash logs, the screens and events leading up to a crash, and error descriptions.</li>
+          <li><strong>Device and app information:</strong> an app-instance identifier, device model, iOS and app version, language, and approximate location derived from your IP address. If you allow tracking, Firebase may also receive the device's advertising identifier.</li>
+        </ul>
+        <p>These reports never include your Apple Health values, food names, calories, weight or other profile measurements, typed text, or photos. An event can show that you connected Apple Health, but not any of your Health data.</p>
+        <p>MealBurn also uses Firebase App Check, which uses Apple's App Attest to confirm that AI requests come from the genuine MealBurn app. It sends a device attestation, not your personal content.</p>
+        <div class="links">
+          <a href="https://firebase.google.com/support/privacy">Firebase privacy and security ↗</a>
+          <a href="https://policies.google.com/privacy">Google Privacy Policy ↗</a>
+        </div>
+      </section>
+
       <section id="purchases">
-        <h2>7. Subscriptions and purchases</h2>
-        <p>If MealBurn offers a paid subscription, purchases are processed by Apple through the App Store. Apple may provide MealBurn with product, transaction, purchase-date, subscription-status, and entitlement information so the app can unlock paid features, restore purchases, and prevent fraud. MealBurn does not receive your full payment-card details.</p>
+        <h2>8. Subscriptions and purchases</h2>
+        <p>MealBurn Pro is an optional auto-renewable subscription. Purchases are processed by Apple through the App Store. Apple may provide MealBurn with product, transaction, purchase-date, subscription-status, and entitlement information so the app can unlock paid features, restore purchases, and prevent fraud. MealBurn does not receive your full payment-card details.</p>
         <p>Apple handles payment data under Apple's privacy terms. Deleting MealBurn does not cancel an active subscription; subscriptions can be managed or cancelled in your Apple Account settings.</p>
       </section>
 
       <section id="permissions">
-        <h2>8. Permissions and local notifications</h2>
+        <h2>9. Permissions and local notifications</h2>
         <p><strong>Camera and Photos</strong> access is used only when you capture or choose a meal photo. <strong>Motion</strong> access is used during a walk you start. <strong>Notification</strong> permission is used for reminders you enable; these notifications are scheduled locally rather than sent from a MealBurn server.</p>
         <p>You can revoke Camera, Photos, Motion, Notifications, tracking, and Apple Health permissions in iOS Settings or the Health app. Core tracking remains available without optional permissions, although the related feature may not work.</p>
       </section>
 
       <section id="not-do">
-        <h2>9. What we do not do</h2>
+        <h2>10. What we do not do</h2>
         <ul>
           <li>We do not sell your Apple Health data, profile measurements, meal log, or meal photos.</li>
           <li>We do not use HealthKit, camera, photo-library, or motion data for advertising, marketing, or data mining.</li>
-          <li>We currently do not use our own analytics or crash-reporting service and do not require a MealBurn account.</li>
+          <li>We do not send Apple Health data, meal details, typed text, or photos to analytics, crash reporting, or advertising services.</li>
+          <li>We do not require a MealBurn account or operate our own server for your data.</li>
           <li>We do not access your contacts, microphone, or precise location.</li>
         </ul>
       </section>
 
       <section id="retention">
-        <h2>10. Retention, deletion, and your choices</h2>
+        <h2>11. Retention, deletion, and your choices</h2>
         <p>Local records remain until you delete them in MealBurn or uninstall the app. Uninstalling removes MealBurn's local app database and shared widget data, subject to Apple's device-backup behavior. MealBurn does not use CloudKit to sync your database.</p>
+        <p>One exception: to keep the free plan's limits fair, MealBurn stores two small counters in the iOS Keychain—how many free meal logs and free search adds you have used. The Keychain keeps these counters after you uninstall the app. They stay on this device, are not synced to iCloud, and contain only the counts.</p>
+        <p>Firebase and Google keep analytics, crash, and advertising data for limited periods under their own retention settings and terms.</p>
         <p>Deleting the app does not delete samples already written to Apple Health, cancel an App Store subscription, or control copies retained by a third-party service under its own terms. You can delete MealBurn-written Health samples in the Health app and manage subscriptions in your Apple Account.</p>
         <p>Because MealBurn has no user account or server-side profile today, we normally cannot identify or remotely delete local app data for you. If you contact support, we retain your email and message only as reasonably needed to respond, keep support records, prevent abuse, and meet legal obligations.</p>
       </section>
 
       <section id="rights">
-        <h2>11. Legal bases and regional rights</h2>
+        <h2>12. Legal bases and regional rights</h2>
         <p>Where privacy law requires a legal basis, MealBurn processes information to provide features you request, with your consent for protected permissions and optional third-party processing, to comply with law, and for limited legitimate interests such as security and support where those interests are not overridden by your rights.</p>
         <p>Depending on where you live, you may have rights to access, correct, delete, restrict, or object to processing, withdraw consent, or opt out of targeted advertising or the sale or sharing of personal information. MealBurn does not sell personal information. Use the in-app and system controls described above or contact us. You may also complain to your local data-protection authority.</p>
       </section>
 
       <section id="security">
-        <h2>12. Security and international processing</h2>
-        <p>MealBurn relies on Apple's app sandbox, device protections, and HealthKit permission controls. No system is completely secure, so we cannot guarantee absolute security.</p>
+        <h2>13. Security and international processing</h2>
+        <p>MealBurn relies on Apple's app sandbox, device protections, and HealthKit permission controls, and on Firebase App Check to protect its AI requests from abuse. No system is completely secure, so we cannot guarantee absolute security.</p>
         <p>Google, Apple, Open Food Facts, and their service providers may process data in countries other than your own under their terms and applicable transfer safeguards. Providers acting on our behalf are required to protect personal data consistently with this policy and applicable law; services acting as independent controllers handle data under their published privacy terms.</p>
       </section>
 
       <section id="children">
-        <h2>13. Children</h2>
+        <h2>14. Children</h2>
         <p>MealBurn is not directed to children under 13 or the higher minimum age required by local law. A parent or guardian should supervise use by a minor, especially because nutrition and health needs differ for children and teenagers. Do not use MealBurn as a substitute for pediatric or professional medical advice.</p>
       </section>
 
       <section id="contact">
-        <h2>14. Changes and contact</h2>
+        <h2>15. Changes and contact</h2>
         <p>We may update this policy when MealBurn's features, providers, or legal requirements change. We will update the effective date and provide additional notice when a material change requires it.</p>
         <p>Questions or privacy requests can be sent to <a href="mailto:zxapps1993@gmail.com">zxapps1993@gmail.com</a>.</p>
       </section>

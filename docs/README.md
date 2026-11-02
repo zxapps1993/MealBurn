@@ -16,15 +16,17 @@ This folder is ready to publish as a static site. It contains:
 
 The app is already configured for these URLs:
 
-- Privacy: `https://hammas1993.github.io/MealBurn-Calorie-Tracker/privacy.html`
-- Terms: `https://hammas1993.github.io/MealBurn-Calorie-Tracker/terms.html`
-- Legal landing page: `https://hammas1993.github.io/MealBurn-Calorie-Tracker/`
+- Privacy: `https://zxapps1993.github.io/MealBurn/privacy.html`
+- Terms: `https://zxapps1993.github.io/MealBurn/terms.html`
+- Legal landing page: `https://zxapps1993.github.io/MealBurn/`
+
+The app also shows this text in Settings (`MealBurn/Views/Profile/Model/LegalDocument.swift` in the app repo). Update both together.
 
 Add the Privacy URL to the App Store Connect **Privacy Policy URL** field. Keep the Terms and Apple Standard EULA links accessible inside the app and on any subscription purchase screen.
 
 ## Release compliance checklist
 
-The documents disclose the current app plus planned AdMob and StoreKit features, but disclosures must always match the shipped binary.
+The documents disclose the shipped app: Gemini AI (scan and Type) through Firebase AI Logic, Firebase Analytics, Crashlytics and App Check, Open Food Facts, AdMob (banner, native, interstitial and rewarded ads), and MealBurn Pro. Disclosures must always match the shipped binary.
 
 - **Google Gemini:** Use a paid Cloud project for the production Gemini API if meal photos may contain personal data. Google's unpaid-service terms allow product-improvement use and human review. Keep the in-app pre-upload disclosure and consent clear.
 - **Open Food Facts:** Register the app's API use, keep a descriptive User-Agent with a working contact, respect current rate limits, attribution, and ODbL terms, and update legacy endpoints when required.
